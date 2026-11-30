@@ -1,0 +1,48 @@
+{
+  "accuracy": 0.9116579265832997,
+  "precision": 0.9072492552135054,
+  "recall": 0.9178219811131203,
+  "f1_score": 0.9125049940071913,
+  "confusion_matrix": {
+    "true_negatives": 4472,
+    "false_positives": 467,
+    "false_negatives": 409,
+    "true_positives": 4568,
+    "matrix": [
+      [
+        4472,
+        467
+      ],
+      [
+        409,
+        4568
+      ]
+    ]
+  },
+  "best_C": 4.0,
+  "vocabulary_size": 50000,
+  "train_size": 39661,
+  "test_size": 9916,
+  "tuning_results": [
+    {
+      "C": 0.5,
+      "val_f1": 0.898958,
+      "val_accuracy": 0.897311
+    },
+    {
+      "C": 1.0,
+      "val_f1": 0.907917,
+      "val_accuracy": 0.906555
+    },
+    {
+      "C": 2.0,
+      "val_f1": 0.911023,
+      "val_accuracy": 0.909916
+    },
+    {
+      "C": 4.0,
+      "val_f1": 0.912082,
+      "val_accuracy": 0.911092
+    }
+  ]
+}

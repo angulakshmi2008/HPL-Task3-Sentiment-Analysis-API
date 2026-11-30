@@ -1,0 +1,18 @@
+{
+  "dataset": "Stanford Large Movie Review Dataset (IMDb aclImdb_v1)",
+  "raw_records": 50000,
+  "missing_records": 0,
+  "empty_after_cleaning": 0,
+  "duplicates_removed": 423,
+  "clean_records": 49577,
+  "class_distribution": {
+    "0_negative": 24696,
+    "1_positive": 24881
+  },
+  "word_count_stats": {
+    "min": 6,
+    "median": 173.0,
+    "mean": 231.21,
+    "max": 2473
+  }
+}
